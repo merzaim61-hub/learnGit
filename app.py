@@ -8,3 +8,8 @@ def login(username):
 
 print(login("Ali"))
 print(login ("mustafa"))
+
+def add(a,b):
+    return a +b;
+print(add(3,8))
+
